@@ -22,3 +22,8 @@ Thay các ảnh `photo-1.jpg` đến `photo-10.jpg` trong assets bằng ảnh th
 ## RSVP
 Form hiện mở ứng dụng email, chưa lưu dữ liệu trực tuyến. Trong `script.js`, thay `YOUR-EMAIL@example.com` bằng email nhận phản hồi.
 Lịch trình/giờ đón khách cụ thể chưa được cung cấp nên thiệp ghi chú sẽ được gia đình thông báo.
+
+
+## Ảnh chân dung
+- `assets/bride-portrait.webp`: ảnh tranh chì cô dâu Lý Ngọc Hương, giữ nguyên ảnh gốc.
+- `assets/groom-portrait.webp`: ảnh tranh chì chú rể Nguyễn Thanh Nhàn, giữ nguyên ảnh gốc.
