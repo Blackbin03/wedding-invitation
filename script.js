@@ -16,8 +16,8 @@ form?.addEventListener("submit",e=>{
   const d=new FormData(form);
   const subject=encodeURIComponent("Phản hồi thiệp cưới Nhàn & Hương");
   const body=encodeURIComponent(`Tên: ${d.get("name")}\nPhản hồi: ${d.get("attendance")}\nLời chúc: ${d.get("message")||"Không có"}`);
-  // Thay YOUR-EMAIL@example.com bằng email nhận phản hồi.
-  location.href=`mailto:YOUR-EMAIL@example.com?subject=${subject}&body=${body}`;
+  // Thay dongoctrung2207@gmail.com bằng email nhận phản hồi.
+  location.href=`mailto:dongoctrung2207@gmail.com?subject=${subject}&body=${body}`;
 });
 const toTop=document.getElementById("toTop");
 window.addEventListener("scroll",()=>toTop.classList.toggle("visible",window.scrollY>500));
